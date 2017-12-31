@@ -1,5 +1,3 @@
-# Cross-Origin Resource Sharing
-
 *Cross-origin resource sharing (CORS) is a mechanism that allows restricted resources (e.g. fonts) on a web page to be requested from another domain outside the domain from which the first resource was served. A web page may freely embed cross-origin images, stylesheets, scripts, iframes, and videos. Certain "cross-domain" requests, notably Ajax requests, are forbidden by default by the same-origin security policy.*
 
 https://en.wikipedia.org/wiki/Cross-origin_resource_sharing
