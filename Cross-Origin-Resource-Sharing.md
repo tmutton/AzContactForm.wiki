@@ -7,7 +7,7 @@ A problem you will encounter upon first usage from a web page is the server will
 - Go to the Resource Group in the Azure Portal
 - Click on the Function
 - Platform features > CORS
-- Add a new value: note: for most browsers there is no easy way to turn this off for local domains so use "*". If you are testing on a domain then use that e.g "http://yourDomain.com"
+- Add a new value: note: for most browsers there is no easy way to turn this off for local domains so use "*" and remove all other values. If you are testing on a domain then use that e.g "http://yourDomain.com"
 - Save
 
 Note: For security reasons it would be best to remove the "*" all when you're finished testing locally. You don't want any domain using your function to post things to.
