@@ -13,3 +13,4 @@ You will find three resources of types:
 - App Service Plan
 - App Service
 - Storage account
+- Event Grid Topic
